@@ -1,0 +1,24 @@
+{
+  "name": "coloria",
+  "version": "0.1.0",
+  "description": "An alpinejs wrapper to Coloris npm package.",
+  "scripts": {
+    "build": "node bin/build.js"
+  },
+  "keywords": [
+    "Alpinejs",
+    "Colorisjs",
+    "Color",
+    "picker"
+  ],
+  "module": "dist/esm.min.js",
+  "unpkg": "dist/cdn.min.js",
+  "author": "abdelhamiderrahmouni",
+  "license": "MIT",
+  "dependencies": {
+    "@melloware/coloris": "^0.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  }
+}
